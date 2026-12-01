@@ -54,24 +54,66 @@ CONTROLS (UGVR turns your controllers into a gamepad; HOOD's gamepad layout)
     + trigger  = UGVR settings menu / laser on-off
     + B or Y   = set your height again 
 
-SETTINGS
+hood_vr.cfg SETTINGS
 -
-XRConfigs\hood_vr.cfg (next to HOOD.exe, made on the first start) - edit with Notepad, restart the game:
-* [view]  body_follows_head, no_head_bob, skip_flat_screen_render, auto_set_height
-* [aim]   aim_with_right_controller, show_dot, show_laser, max_distance
-* [hands] items_on_controllers, phone_in_left_hand, hide_game_arms,
-            weapon_offset / weapon_rotation_degrees (Vector3: metres / degrees, from your right controller),
-            phone_offset / phone_rotation_degrees (from your left controller)
-            arms_from_shoulders (true/false), shoulder_offset (Vector3: your right shoulder from your eyes, metres)
-* [hud]   distance (metres in front of you, default 1.5), width (metres, default 1.8 - the height follows),
-            up_down (metres, negative = lower, default -0.2), game_layout (true = HUD laid out like on a monitor)
-            world_markers (true = quest / map markers shown as light beams in the world)
-            Tip: the game's own Settings > UI Scale also makes the HUD text bigger.
-* [controls] combo_switch = "left_grip_or_thumbrest" (or "left_grip", "thumbrest_touch", or "primary_touch" =
-               touch the right stick, as in UGVR)
-  XRConfigs\hood_xr_game_options.cfg etc. are UGVR's own settings (turning type / speed, world scale, hands...).
+[view]
 
-The game-specific code is all in xr_injector\custom_scripts\custom_game_script.gd (search for "HOOD VR").
+- body_follows_head = true: your character turns to face where you look.
+- no_head_bob = true: stops the game bobbing the camera while you walk, which can make you sick in VR.
+- skip_flat_screen_render = true: stops drawing the game a second time for the monitor, which makes it run faster.
+- auto_set_height = true: measures your height 3 seconds after starting so your eyes match the character's.
+
+[aim]
+
+- aim_with_right_controller = true: shooting and interacting go where your right controller points. If false, they go where you look.
+- show_dot = true: shows the white aim dot while you play.
+- show_laser = false: draws a thin blue line from your gun to the aim dot.
+- max_distance = 80.0: how far, in metres, the aim reaches to find what you point at.
+- show_pointer_line = false: shows UGVR's white laser line on menus. If false, you only get the dot.
+
+[hands]
+
+- items_on_controllers = true: guns, items and the phone follow your controllers. If false, they stay where the game puts them.
+- phone_in_left_hand = true: the phone sits in your left hand. If false, it goes in your right hand.
+- hide_game_arms = false: hides the game's own arms and leaves only the gun or item.
+- arms_from_shoulders = true: the arms come out of your shoulders and bend to reach your hands. If false, the whole arm set is stuck to the controller.
+- shoulder_offset = Vector3(0.18, -0.22, 0.06): where your right shoulder is from your eyes (the left is mirrored). Change it if the elbows look too high, low or wide.
+- weapon_offset = Vector3(0, 0, 0): moves the gun from your right controller.
+- weapon_rotation_degrees = Vector3(0, 0, 0): tilts the gun, in degrees. The first number tilts it up and down, the second turns it left and right, the third rolls it.
+- phone_offset = Vector3(0, 0, 0): moves the phone from your left controller. All zeros uses the built-in spot of 0, 0.07, -0.04.
+- phone_rotation_degrees = Vector3(0, 0, 0): tilts the phone, in degrees.
+- show_ugvr_hands = false: shows UGVR's blue see-through hands.
+
+[hud]
+
+- distance = 1.5: how far in front of you the HUD and menu screen hangs, in metres. Smaller is closer.
+- width = 1.8: the screen width in metres. Bigger makes the HUD bigger, and the height follows.
+- up_down = -0.2: moves the screen up or down. Negative is lower.
+- game_layout = true: lays out the HUD like on a monitor. If false, you get Godot's tiny VR layout.
+- world_markers = true: shows quest and map markers in the world with name and distance. If false, there are no markers at all.
+- marker_beams = false: adds the tall light beam to each marker.
+
+[vehicle]
+
+- view = "chase": the camera for the car and skateboard.
+"chase": behind you, turning with the game camera. The right stick turns it.
+"seat": the driver's seat, with blacked-out windows.
+"game": plain UGVR, with the old spinning problem.
+- car_eye_offset = Vector3(0, 0.72, -0.05): only used with "seat". It's your eye position from the driver's seat, and here the order is left, up, forward.
+- skate_eye_height = 1.55: only used with "seat". It's your eye height above the board.
+
+[controls]
+
+- combo_switch = "left_grip: what you hold for the extra buttons. While holding it, the left stick is the d-pad, the left stick click is pause, Y is the phone and X is the map.
+"left_grip": left grip.
+"left_grip": the left grip only.
+auto_sprint = true: you run whenever you push the stick. If false, you walk, and clicking the left stick sprints.
+
+[cheats]
+
+- unlimited_ammo = true: guns never run out and never need reloading.
+- move_speed_multiplier = 1.0: walking and running speed. 1.3 is 30% faster, 0.8 is slower.
+
 
 
 CREDITS
