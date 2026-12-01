@@ -13,9 +13,9 @@ INSTALL
 -
 extract HOOD_VR.zip into game folder add --rendering-driver d3d12 to a Steam launch option or shortcut if game lags or crashes
 
-## Launch_VR_or_Flat.bat
+## Launch_VR_or_Flat.bat (optional)
   It asks you to pick: V: turns the VR mod on and starts the game in VR. F: turns the VR mod off and starts the game normally on your monitor. Q: quits without starting.
-## Toggle_VR_Mod.bat
+## Toggle_VR_Mod.bat (optional)
   to just toggle VR or normal it change the override.cfg = VR to override.cfg.bak = no VR]
 
 WHAT THE MOD DOES IN HOOD
