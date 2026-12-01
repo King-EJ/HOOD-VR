@@ -1,5 +1,5 @@
 # HOOD-VR
-VR mod for HOOD
+VR mod for HOOD (tested solo)
 
 <img width="1839" height="855" alt="hood1" src="https://github.com/user-attachments/assets/26959b31-51c0-48d6-9663-74a4b33658be" />
 
