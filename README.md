@@ -32,7 +32,7 @@ WHAT THE MOD DOES IN HOOD
   - In vehicles, seats, billiards, skateboard, inventory / crafting views and 3rd person the game camera is left
     alone (UGVR just follows it).
 
-CONTROLS (UGVR turns your controllers into a gamepad; HOOD's gamepad layout)
+CONTROLS VR controllers layout)
 -
 ## RIGHT controller                         LEFT controller
     Trigger      = use / shoot               Trigger      = alt use / aim
