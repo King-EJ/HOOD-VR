@@ -11,9 +11,12 @@ HOOD runs on Godot 4.7.2. UGVR is loaded by Godot itself through override.cfg - 
 
 INSTALL
 -
-  Copy everything in this zip (override.cfg, the xr_injector folder and the .godot folder) into the HOOD folder,
-  next to HOOD.exe. Start your VR runtime (SteamVR / Oculus / Virtual Desktop / WMR) first, then start HOOD.exe.
-  To uninstall: delete override.cfg (and the xr_injector / .godot folders).
+extract HOOD_VR.zip into game folder add --rendering-driver d3d12 to a Steam launch option or shortcut if game lags or crashes
+
+## Launch_VR_or_Flat.bat
+  It asks you to pick: V: turns the VR mod on and starts the game in VR. F: turns the VR mod off and starts the game normally on your monitor. Q: quits without starting.
+## Toggle_VR_Mod.bat
+  to just toggle VR or normal it change the override.cfg = VR to override.cfg.bak = no VR]
 
 WHAT THE MOD DOES IN HOOD
   - The headset shows the game world. (HOOD draws its world in a small low-res viewport of its own; the mod gives
