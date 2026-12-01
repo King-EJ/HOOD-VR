@@ -41,7 +41,7 @@ CONTROLS (UGVR turns your controllers into a gamepad; HOOD's gamepad layout)
     B            = interact / reload         Y            = inventory
     Stick L / R  = snap turn                 Stick        = move
     Stick click  = 1st / 3rd person          Stick click  = sprint (car: horn)
-##  Hold the LEFT GRIP (or rest your thumb on the right thumbrest, if your headset/runtime sends it), then:
+##  Hold the LEFT GRIP then:
     + push the LEFT stick       = d-pad: up ping / radio, down holster, left drop item, right drag body / build
     + LEFT stick click          = pause menu
     + LEFT Y                    = phone
